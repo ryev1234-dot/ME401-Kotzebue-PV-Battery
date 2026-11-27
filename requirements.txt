@@ -1,0 +1,4 @@
+numpy
+pandas
+matplotlib
+python-docx   # only needed to rebuild the Word/PDF report (docs/build_report.py)

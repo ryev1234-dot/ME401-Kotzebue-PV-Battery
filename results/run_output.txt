@@ -1,0 +1,9 @@
+FINAL RESULTS — INPUT DATA: kotzebue_synthetic_proxy_8760.csv
+Best feasible scenario: S1
+
+Scenario comparison:
+Scenario  PV_kW  Battery_kWh  Battery_kW  Diesel_kW  LPSP     RF  Fuel_gal_yr  CO2_tonnes_yr   CapEx_$  LCOE_$_kWh  Payback_yr
+      S0      0            0           0      3,354     0      0    1.883e+06      1.921e+04         0       0.319           0
+      S1  6,707            0           0      3,354     0 0.2402    1.515e+06      1.545e+04 1.068e+07      0.3101       9.799
+      S2  6,707          838         335      3,354     0 0.2443    1.501e+06      1.531e+04 1.126e+07      0.3116       10.14
+      S3    NaN          NaN         NaN        NaN   NaN    NaN          NaN            NaN       NaN         NaN         NaN

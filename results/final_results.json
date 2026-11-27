@@ -1,0 +1,22 @@
+{
+  "PV_kW": 6707,
+  "Battery_kWh": 0,
+  "Battery_kW": 0,
+  "LPSP": 0.0,
+  "RF": 0.24024592436887104,
+  "Fuel_gal_yr": 1514940.7278252598,
+  "CO2_tonnes_yr": 15452.39542381765,
+  "CapEx_$": 10677544.0,
+  "Annual_OM_$": 114019.0,
+  "Fuel_cost_$": 4953856.179988599,
+  "Annual_cost_$": 5984120.753275014,
+  "LCOE_$_kWh": 0.3100580744554764,
+  "Unmet_kWh": 0.0,
+  "Curtail_kWh": 646185.4647470328,
+  "Diesel_kWh": 14663253.45454719,
+  "Scenario": "S1",
+  "Diesel_kW": 3353.5,
+  "Fuel_saved_vs_S0_gal_yr": 368100.0630809488,
+  "CO2_saved_vs_S0_tonnes_yr": 3754.6206434256765,
+  "Payback_yr": 9.798894689699905
+}
